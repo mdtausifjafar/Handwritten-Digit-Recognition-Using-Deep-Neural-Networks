@@ -51,7 +51,7 @@ The model achieved an impressive **97.93% accuracy** on the unseen test set, dem
 
 ## Project Structure
 
-- `Handwritten Digit Classifier.ipynb`: The complete source code, including data visualization and evaluation.
+- `Handwritten Digit Recognition Using Deep Neural Networks.ipynb`: The complete source code, including data visualization and evaluation.
 - `README.md`: Project documentation.
 - `requirements.txt`: List of Python dependencies.
 - `.gitignore`: Files to be excluded from version control.
